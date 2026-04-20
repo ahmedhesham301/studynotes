@@ -83,7 +83,6 @@ To preview the changes a CLI command would make to the YAML file without applyin
 ```
 > there is another type of dry run which reflects what will happen on the server using 
 > `--dry-run=server`
-```
 # Apply
 is used to **create or update Kubernetes resources**.
 ```bash
@@ -160,3 +159,41 @@ template
     matchLabels:
       app: app-nginx
 ```
+
+## editing a resources without a file definition file
+> **IT WONT UPDATE THE YAML FILE**
+```bash
+kubectl edit pod <resource-type> <resource-name>
+```
+
+# Monitoring
+## using metrics-server(built in in some distros)
+```bash
+kubectl top <node or pod>
+```
+# Logs
+```bash
+kubectl logs <podnmae>
+```
+if there are multiple containers in a pod u must specify their name
+```bash
+kubectl logs <podName> <containerName>
+```
+
+# Rollouts
+## Check Rollout Status
+
+```bash
+kubectl rollout status <resource>
+```
+## View Rollout History
+
+```
+kubectl rollout history <resource>
+```
+## Roll Back a Rollout
+
+```bash
+kubectl rollout undo <resource>
+```
+
