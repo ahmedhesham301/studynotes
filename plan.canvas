@@ -7,14 +7,17 @@
 		{"id":"1684ad70133f8f56","type":"text","text":"K8S","x":40,"y":-640,"width":250,"height":60},
 		{"id":"7686bb06404690a5","type":"text","text":"helm","x":340,"y":-640,"width":250,"height":60},
 		{"id":"6caef7e8248011b5","type":"text","text":"argocd","x":640,"y":-640,"width":250,"height":60},
-		{"id":"1b39b88a4afe1bd5","type":"text","text":"EKS","x":960,"y":-640,"width":250,"height":60},
+		{"id":"1b39b88a4afe1bd5","type":"text","text":"EKS","x":960,"y":-640,"width":250,"height":60,"color":"4"},
 		{"id":"31d5c6e08eea2064","type":"text","text":"vault","x":1560,"y":-640,"width":250,"height":60},
 		{"id":"31261dcbe62f548d","type":"text","text":"mongodb","x":1560,"y":-560,"width":250,"height":60},
 		{"id":"e364935fb346ecff","type":"text","text":"database advanced","x":1560,"y":-480,"width":250,"height":60},
-		{"id":"bdb18a4995edbbbb","x":1560,"y":-400,"width":250,"height":60,"type":"text","text":"fill the gaps in aws\nmake projects using serverless and services i did not use before"},
-		{"id":"c61ddb7da9437b62","type":"text","text":"aws secutiy","x":1560,"y":-320,"width":250,"height":60},
-		{"id":"c517bdcd68eba31f","x":1560,"y":-240,"width":250,"height":60,"type":"text","text":"AWS Advanced Networking"},
-		{"id":"0b2eea63ede7783c","type":"text","text":"OpenTelemetry","x":1560,"y":-720,"width":250,"height":60}
+		{"id":"bdb18a4995edbbbb","type":"text","text":"fill the gaps in aws\nmake projects using serverless and services i did not use before","x":1560,"y":-400,"width":250,"height":110},
+		{"id":"0b2eea63ede7783c","type":"text","text":"OpenTelemetry","x":1560,"y":-720,"width":250,"height":60},
+		{"id":"e46e2d5fe53dda92","type":"text","text":"**External Secrets Operator**\nAWS Secrets Manager then vault ","x":1260,"y":-650,"width":250,"height":80},
+		{"id":"02b640def93c0511","x":1560,"y":-800,"width":250,"height":60,"type":"text","text":"**gRPC**"},
+		{"id":"c517bdcd68eba31f","type":"text","text":"AWS Advanced Networking","x":1560,"y":-180,"width":250,"height":60},
+		{"id":"c61ddb7da9437b62","type":"text","text":"aws secutiy","x":1560,"y":-260,"width":250,"height":60},
+		{"id":"21d0e7dedab86a8c","x":1560,"y":-880,"width":250,"height":60,"type":"text","text":"**Apache Kafka**"}
 	],
 	"edges":[
 		{"id":"34a3facc8ed1e907","fromNode":"d896b7b597d958d7","fromSide":"right","toNode":"55b1cefa110dea21","toSide":"left"},
@@ -22,6 +25,7 @@
 		{"id":"82a5459f373a1cb2","fromNode":"f40bdc3d981a08bd","fromSide":"right","toNode":"7098bf409f60423c","toSide":"left"},
 		{"id":"80d929222ff2b510","fromNode":"7686bb06404690a5","fromSide":"right","toNode":"6caef7e8248011b5","toSide":"left"},
 		{"id":"4dce35496f3215eb","fromNode":"6caef7e8248011b5","fromSide":"right","toNode":"1b39b88a4afe1bd5","toSide":"left"},
-		{"id":"685178ddc3495291","fromNode":"1684ad70133f8f56","fromSide":"right","toNode":"7686bb06404690a5","toSide":"left"}
+		{"id":"685178ddc3495291","fromNode":"1684ad70133f8f56","fromSide":"right","toNode":"7686bb06404690a5","toSide":"left"},
+		{"id":"ff3abda26620bca9","fromNode":"1b39b88a4afe1bd5","fromSide":"right","toNode":"e46e2d5fe53dda92","toSide":"left"}
 	]
 }
